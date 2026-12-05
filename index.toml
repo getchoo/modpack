@@ -161,6 +161,11 @@ hash = "91134324bc8610fd3d7506edc61a4e27a41222a080d2dc8b5073d32f9505376e"
 metafile = true
 
 [[files]]
+file = "mods/ping-in-tablist.pw.toml"
+hash = "fb317ce39aa4ddb935024fcda3f0b12005e6efe18f835968367e96f0af1e7b57"
+metafile = true
+
+[[files]]
 file = "mods/raised.pw.toml"
 hash = "074d017368a83da7616a8850ed03de01795f21bdf06c11c302e96b264a5e39d9"
 metafile = true
