@@ -11,7 +11,3 @@ hash = "e48170286c5bd8275a04dbb455744e352aab94dc3946db101b414dad563e6a29b65ca8e2
 [update.modrinth]
 mod-id = "YBz7DOs8"
 version = "tSrAp0gK"
-
-[option]
-optional = true
-description = "Optifine skybox textures for Sodium"

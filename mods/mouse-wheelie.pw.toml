@@ -1,17 +1,13 @@
 name = "Mouse Wheelie"
-filename = "mouse-wheelie-1.16.4+mc26.3.jar"
+filename = "mouse-wheelie-1.16.5+mc26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/u5Ic2U1u/versions/Gd0zpYQR/mouse-wheelie-1.16.4%2Bmc26.3.jar"
+url = "https://cdn.modrinth.com/data/u5Ic2U1u/versions/yTdIzkyL/mouse-wheelie-1.16.5%2Bmc26.3.jar"
 hash-format = "sha512"
-hash = "f4cee333ce3c37a9d5d6572af5125586ac017c5f05d55846ec7bc86df33f52b497258fd5a9b7ca243600ce1e1b06f2abddac5ca647741633f8793409ee96a79d"
+hash = "1e47213a271d6cf958e5cc3ffe77239e4c22654240b4e550771c0c191e136532d672173a9ca246cbab3c8e7a99dfe0937f3020bcdc2643ef9655aa76db3e123e"
 
 [update]
 [update.modrinth]
 mod-id = "u5Ic2U1u"
-version = "Gd0zpYQR"
-
-[option]
-optional = true
-description = "Cool inventory management tweaks"
+version = "yTdIzkyL"

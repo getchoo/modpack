@@ -1,13 +1,13 @@
 name = "Immersive Optimization"
-filename = "immersive_optimization-fabric-26.1.2-0.1.6.jar"
+filename = "immersive_optimization-fabric-26.3-0.3.0.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/vNZgQmjg/versions/bIrgTbLO/immersive_optimization-fabric-26.1.2-0.1.6.jar"
+url = "https://cdn.modrinth.com/data/vNZgQmjg/versions/sOIMKphA/immersive_optimization-fabric-26.3-0.3.0.jar"
 hash-format = "sha512"
-hash = "3e4424a556bed98af2d2852eb0457c4757b2fd1c914ced0f15eafa273a18133970934729d28ff2b3e631e2968da30357cc3f2068f1b860b3b8eba96d4def908c"
+hash = "7f83fe02c62d81555b3bc73da96f0be71532309f057685666f5e1cb5eba5f0443ad93e1f9eb568bd29a1500b8a3dbfed401ae4f5f28fe2b959c179caa0749557"
 
 [update]
 [update.modrinth]
 mod-id = "vNZgQmjg"
-version = "bIrgTbLO"
+version = "sOIMKphA"
