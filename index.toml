@@ -171,6 +171,11 @@ hash = "074d017368a83da7616a8850ed03de01795f21bdf06c11c302e96b264a5e39d9"
 metafile = true
 
 [[files]]
+file = "mods/rrls.pw.toml"
+hash = "6a6aeffd9c9320232556ae6b74393548820a03d00eaa2da9dd6a64e3ef74b66d"
+metafile = true
+
+[[files]]
 file = "mods/smooth-scroll.pw.toml"
 hash = "18f6165329096c1107aff62200d3dda959f417d74f41c4ae96a67c879f93a2fb"
 metafile = true
